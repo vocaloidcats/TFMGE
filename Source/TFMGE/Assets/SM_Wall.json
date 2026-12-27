@@ -1,0 +1,13 @@
+{
+ "kind": "staticMesh",
+ "package": "/TFMGE/Meshes/SM_Wall",
+ "source": "wall.glb",
+ "scale": 100.0,
+ "collision": "box",
+ "materials": [
+  {
+   "$object": "/TFMGE/Materials/M_Wall.M_Wall",
+   "class": "/Script/Engine.Material"
+  }
+ ]
+}

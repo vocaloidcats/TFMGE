@@ -1,0 +1,140 @@
+{
+  "formatVersion": 1,
+  "id": "TFMGE",
+  "version": "1.0.1",
+  "description": "1v1 duels on closed-off spots of SYS$HORIZON. Random class and gun, the same for both.",
+  "target": "discovery-12.01-1439418",
+  "mounts": [
+    {
+      "root": "/TFMGE/",
+      "contentPath": "../../../Discovery/Plugins/Mods/TFMGE/Content/"
+    }
+  ],
+  "assets": [
+    {
+      "package": "/TFMGE/Materials/M_Wall",
+      "objectPath": "/TFMGE/Materials/M_Wall.M_Wall",
+      "class": "/Script/Engine.Material",
+      "kind": "material",
+      "override": false
+    },
+    {
+      "package": "/TFMGE/Meshes/SM_Wall",
+      "objectPath": "/TFMGE/Meshes/SM_Wall.SM_Wall",
+      "class": "/Script/Engine.StaticMesh",
+      "kind": "staticMesh",
+      "override": false
+    },
+    {
+      "package": "/TFMGE/WBP_Keys",
+      "objectPath": "/TFMGE/WBP_Keys.WBP_Keys_C",
+      "class": "/Script/UMG.WidgetBlueprintGeneratedClass",
+      "kind": "widget",
+      "override": false
+    }
+  ],
+  "scripts": [
+    "Script/TFMGECore.as",
+    "Script/TFMGEGlass.as",
+    "Script/TFMGEGrapple.as",
+    "Script/TFMGEHud.as",
+    "Script/TFMGEKit.as",
+    "Script/TFMGELeftovers.as",
+    "Script/TFMGELooks.as",
+    "Script/TFMGEMode.as",
+    "Script/TFMGEScreen.as",
+    "Script/TFMGESpots.as",
+    "Script/TFMGEWalls.as"
+  ],
+  "settings": "settings.json",
+  "matchPresets": "match_presets.json",
+  "containers": [
+    {
+      "toc": "Content/Paks/TFMGE_P.utoc",
+      "encoding": "EmbarkUE",
+      "signed": false
+    }
+  ],
+  "files": [
+    {
+      "path": "Content/Paks/TFMGE_P.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "path": "Content/Paks/TFMGE_P.ucas",
+      "bytes": 32856,
+      "sha256": "fce6161db528e77e4a4950698127bb7c7ec9ff67d7b717c5170cf5b4c5e4b2dd"
+    },
+    {
+      "path": "Content/Paks/TFMGE_P.utoc",
+      "bytes": 720,
+      "sha256": "a558112813283527910a94c202f0329323d7cb721dd717519a3014f59cdb75d6"
+    },
+    {
+      "path": "Script/TFMGECore.as",
+      "bytes": 31032,
+      "sha256": "2a3d1580733af1a868c51a1668c1d1ac8b418db9a57801f47ee2dc32b8040b58"
+    },
+    {
+      "path": "Script/TFMGEGlass.as",
+      "bytes": 2350,
+      "sha256": "3f097b8a54ec08f2b97f5ad03c8e819713c5e22234741853c721a748d038ffe7"
+    },
+    {
+      "path": "Script/TFMGEGrapple.as",
+      "bytes": 2909,
+      "sha256": "7081e14941810e975ba399569504b0df6ca77ab0a6b55f325124d3e067be9754"
+    },
+    {
+      "path": "Script/TFMGEHud.as",
+      "bytes": 2518,
+      "sha256": "63e61f151fb88a543952eade4b60bd8cf87966ca11892a4eb5c8d2509def2c7b"
+    },
+    {
+      "path": "Script/TFMGEKit.as",
+      "bytes": 7770,
+      "sha256": "3f69148710ea7c883e3410b43f13ad2b61512135280cfbbb42274a8b7d5d885c"
+    },
+    {
+      "path": "Script/TFMGELeftovers.as",
+      "bytes": 4437,
+      "sha256": "40b89b5c973aac5e01a6930dccb7654a801d404559a78683c450c02da3b9d825"
+    },
+    {
+      "path": "Script/TFMGELooks.as",
+      "bytes": 719,
+      "sha256": "1e1c8161decba5d48de7145de41e87ebf7396bf38aa36390c3af74c4ec4655df"
+    },
+    {
+      "path": "Script/TFMGEMode.as",
+      "bytes": 8601,
+      "sha256": "61e7ef818fb5baec433a5101c3b5ee1c034b41b8366bd32415a4fb8a8d262652"
+    },
+    {
+      "path": "Script/TFMGEScreen.as",
+      "bytes": 3866,
+      "sha256": "021846ef9838692ca348747abcbd0bc32eb7886128124497e1fefc8818d5119f"
+    },
+    {
+      "path": "Script/TFMGESpots.as",
+      "bytes": 26531,
+      "sha256": "a568eb72fd718fa202b1cfd743cf830b6526b0245cd517d87e7cd9f1d15dc200"
+    },
+    {
+      "path": "Script/TFMGEWalls.as",
+      "bytes": 2731,
+      "sha256": "95a4da271638bcdb6aa06f97102db56ffc138ecc34ec8ead93fc3a1807413ff0"
+    },
+    {
+      "path": "match_presets.json",
+      "bytes": 468,
+      "sha256": "2846d3ca5fe4b799ca653fd154007601deafa2d96413fbd16701f2349cc313aa"
+    },
+    {
+      "path": "settings.json",
+      "bytes": 832,
+      "sha256": "405a4f081dbbdadb28785b82377f9dbfd06816358903adb7cca41bcc27df7d07"
+    }
+  ]
+}

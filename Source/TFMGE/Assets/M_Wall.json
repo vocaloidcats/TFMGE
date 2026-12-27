@@ -1,0 +1,20 @@
+{
+ "kind": "material",
+ "package": "/TFMGE/Materials/M_Wall",
+ "domain": "surface",
+ "shadingModel": "unlit",
+ "blendMode": "translucent",
+ "twoSided": false,
+ "shader": "M_Wall.hlsl",
+ "scalars": {
+  "Glow": 1.2
+ },
+ "vectors": {
+  "WallColor": [
+   1.0,
+   0.62,
+   0.04,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "gameModes": [
+    "Development"
+  ],
+  "presets": [
+    {
+      "id": "tfmge",
+      "label": "TFMGE (SYS$HORIZON)",
+      "scenarioName": "Development",
+      "gameMode": "Development",
+      "map": "MP_Arena_02",
+      "mapVariant": "DA_MV_Arena_02_Base",
+      "mapCondition": "DA_EC_Arena_02_Afternoon",
+      "maxSquads": 16,
+      "maxSquadSize": 1,
+      "fillWithBots": false,
+      "maxPlayers": 12
+    }
+  ]
+}

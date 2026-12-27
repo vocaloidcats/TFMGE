@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "settings": [
+    { "key": "gadgets", "type": "bool", "label": "Gadgets", "description": "Both players also get the same random gadgets.", "category": "Duels", "scope": "server", "default": false },
+    { "key": "specs", "type": "bool", "label": "Specializations", "description": "Both players also get the same random specialization.", "category": "Duels", "scope": "server", "default": true },
+    { "key": "wins", "type": "int", "label": "Rounds to win", "description": "Whoever wins this many rounds first wins the match.", "category": "Duels", "scope": "server", "default": 5, "min": 1, "max": 20, "step": 1 }
+  ]
+}
