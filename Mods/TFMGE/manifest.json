@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "TFMGE",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "1v1 duels on closed-off spots of SYS$HORIZON. Random class and gun, the same for both.",
   "target": "discovery-12.01-1439418",
   "mounts": [
@@ -11,6 +11,13 @@
     }
   ],
   "assets": [
+    {
+      "package": "/TFMGE/DA_GameMode_TFMGE",
+      "objectPath": "/TFMGE/DA_GameMode_TFMGE.DA_GameMode_TFMGE",
+      "class": "/Script/Angelscript.DiscoveryGameModeDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
     {
       "package": "/TFMGE/Materials/M_Wall",
       "objectPath": "/TFMGE/Materials/M_Wall.M_Wall",
@@ -37,6 +44,7 @@
     "Script/TFMGECore.as",
     "Script/TFMGEGlass.as",
     "Script/TFMGEGrapple.as",
+    "Script/TFMGEHitreg.as",
     "Script/TFMGEHud.as",
     "Script/TFMGEKit.as",
     "Script/TFMGELeftovers.as",
@@ -63,13 +71,13 @@
     },
     {
       "path": "Content/Paks/TFMGE_P.ucas",
-      "bytes": 32856,
-      "sha256": "fce6161db528e77e4a4950698127bb7c7ec9ff67d7b717c5170cf5b4c5e4b2dd"
+      "bytes": 33849,
+      "sha256": "50919f90e8d8436a036e83be9eb9328a3a640184c290a7ddc2d82cdd9088ddd9"
     },
     {
       "path": "Content/Paks/TFMGE_P.utoc",
-      "bytes": 720,
-      "sha256": "a558112813283527910a94c202f0329323d7cb721dd717519a3014f59cdb75d6"
+      "bytes": 816,
+      "sha256": "ff6fc6eb80c772dbf807353080f7fe2190ddf816ff1754a688f568dc3a13aa68"
     },
     {
       "path": "Script/TFMGECore.as",
@@ -85,6 +93,11 @@
       "path": "Script/TFMGEGrapple.as",
       "bytes": 2909,
       "sha256": "7081e14941810e975ba399569504b0df6ca77ab0a6b55f325124d3e067be9754"
+    },
+    {
+      "path": "Script/TFMGEHitreg.as",
+      "bytes": 7619,
+      "sha256": "220a06d2fadce14a05b5c3e733231da192247af0fcc48a82a88240a00d957db4"
     },
     {
       "path": "Script/TFMGEHud.as",

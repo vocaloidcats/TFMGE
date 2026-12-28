@@ -1,4 +1,4 @@
-# TFMGE 1.0.1
+# TFMGE 1.0.2
 
 1v1 duels for Project Rediscovered 1.6.6, in the style of MGE from Team Fortress 2. You fight on ten closed-off spots of SYS$HORIZON, and every round both players get the same random class, gun and specialization.
 
@@ -53,6 +53,10 @@ The panel in the top left corner shows the score, the gun, and whether your oppo
 The spots: Blue Room, Roof Garden, Red Hall, Museum, Orange Office, Terrace, Green Room, Ladder Room, Big Office and Alley.
 
 Left out are shotguns, the MGL32, the minigun, the flamethrower, bows, throwing knives and melee weapons, and specializations that open walls, leave things behind or do nothing in a duel.
+
+## Hits
+
+The server checks every hit against where it thinks the target was. The game's own limits drop hits on fast players that were good on the shooter's screen, so TFMGE makes them wider, the same way as TFDuels. The server log shows every 10 seconds how many hits were seen and how many counted (`[TFMGE] Hits by`).
 
 ## Settings (host)
 
