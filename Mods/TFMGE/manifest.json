@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "TFMGE",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "1v1 duels on closed-off spots of SYS$HORIZON. Random class and gun, the same for both.",
   "target": "discovery-12.01-1439418",
   "mounts": [
@@ -41,6 +41,7 @@
     }
   ],
   "scripts": [
+    "Script/TFMGEAim.as",
     "Script/TFMGECore.as",
     "Script/TFMGEGlass.as",
     "Script/TFMGEGrapple.as",
@@ -78,6 +79,11 @@
       "path": "Content/Paks/TFMGE_P.utoc",
       "bytes": 816,
       "sha256": "ff6fc6eb80c772dbf807353080f7fe2190ddf816ff1754a688f568dc3a13aa68"
+    },
+    {
+      "path": "Script/TFMGEAim.as",
+      "bytes": 3015,
+      "sha256": "29485b2a7f5ceb294f87c6b2423e20297042f1fa1e8854525a4cb86b3315ab29"
     },
     {
       "path": "Script/TFMGECore.as",

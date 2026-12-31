@@ -1,4 +1,4 @@
-# TFMGE 1.0.2
+# TFMGE 1.0.3
 
 1v1 duels for Project Rediscovered 1.6.6, in the style of MGE from Team Fortress 2. You fight on ten closed-off spots of SYS$HORIZON, and every round both players get the same random class, gun and specialization.
 
@@ -57,6 +57,10 @@ Left out are shotguns, the MGL32, the minigun, the flamethrower, bows, throwing 
 ## Hits
 
 The server checks every hit against where it thinks the target was. The game's own limits drop hits on fast players that were good on the shooter's screen, so TFMGE makes them wider, the same way as TFDuels. The server log shows every 10 seconds how many hits were seen and how many counted (`[TFMGE] Hits by`).
+
+## Walking while aiming
+
+Rediscovered 1.6.6 does not slow you down while you aim with most of the guns: the server never learns that you are aiming. TFMGE fixes that, so every gun with an aim button walks at the speed of its class: Light 2.5 m/s, Medium 2.0 m/s, Heavy 1.8 m/s and 1.38 m/s with the M134. The Heavy values are those of the real game since update 12.7.0; Rediscovered still has 1.5 m/s. Only this mode changes; other modes stay as they are.
 
 ## Settings (host)
 
